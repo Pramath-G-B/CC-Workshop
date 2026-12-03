@@ -1,1 +1,2 @@
 # CC-Workshop
+# Getting started
